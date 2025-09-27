@@ -1,0 +1,6 @@
+[submodule "simple-portfolio"]
+	path = simple-portfolio
+	url = https://github.com/sujal12344/simple-portfolio
+[submodule "portfolio-aceternity"]
+	path = portfolio-aceternity
+	url = https://github.com/sujal12344/portfolio-aceternity
